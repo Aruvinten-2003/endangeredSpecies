@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">endangeredspecies</string>
+    <string name="imgLarge">Endangered Species Image</string>
+    <string name="selected_species">Selected Species</string>
+</resources>
